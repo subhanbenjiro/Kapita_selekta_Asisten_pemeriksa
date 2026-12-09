@@ -1,0 +1,8 @@
+[
+  {"file": "data/pdf/esp32_datasheet_en.pdf", "komponen": "ESP32", "dokumen": "ESP32 Series Datasheet Version 5.3", "jenis": "datasheet"},
+  {"file": "data/pdf/ads1115.pdf", "komponen": "ADS1115", "dokumen": "ADS111x Datasheet SBAS444E (Dec 2024)", "jenis": "datasheet"},
+  {"file": "data/pdf/bst-bme280-ds002.pdf", "komponen": "BME280", "dokumen": "BME280 Data sheet rev. 1.24 (BST-BME280-DS001-24)", "jenis": "datasheet"},
+  {"file": "data/pdf/ETASR_9640.pdf", "komponen": "jurnal-etasr-2025", "dokumen": "Bhavya & Sudharshan 2025, ETASR 15(2)", "jenis": "jurnal"},
+  {"file": "data/pdf/jurnal.pdf", "komponen": "jurnal-sensors-2023", "dokumen": "Fereira dkk. 2023, Sensors 23, 6039", "jenis": "jurnal"},
+  {"file": "data/pdf/s41598-025-25328-2.pdf", "komponen": "jurnal-scirep-2025", "dokumen": "Bagdadee dkk. 2025, Sci. Reports 15:41491", "jenis": "jurnal"}
+]

@@ -1,0 +1,8 @@
+[
+  {"file": "data/pdf/[ISI].pdf", "komponen": "[ISI: mis. ESP32-WROOM-32]", "dokumen": "[ISI: judul + revisi]", "jenis": "datasheet"},
+  {"file": "data/pdf/[ISI].pdf", "komponen": "[ISI]", "dokumen": "[ISI]", "jenis": "datasheet"},
+  {"file": "data/pdf/[ISI].pdf", "komponen": "[ISI]", "dokumen": "[ISI]", "jenis": "datasheet"},
+  {"file": "data/pdf/[ISI].pdf", "komponen": "jurnal-etasr-2025", "dokumen": "Bhavya & Sudharshan 2025", "jenis": "jurnal"},
+  {"file": "data/pdf/[ISI].pdf", "komponen": "jurnal-sensors-2023", "dokumen": "Schwamback dkk. 2023", "jenis": "jurnal"},
+  {"file": "data/pdf/[ISI].pdf", "komponen": "jurnal-scirep-2025", "dokumen": "Raheja dkk. 2025", "jenis": "jurnal"}
+]

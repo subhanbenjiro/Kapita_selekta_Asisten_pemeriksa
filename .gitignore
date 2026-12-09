@@ -1,0 +1,26 @@
+.env
+*.env
+.venv/
+__pycache__/
+*.pyc
+data/pdf/
+index/
+keluaran/
+catatan-pemakaian.csv
+gagal.jsonl
+
+# env, cache, data lokal
+.pytest_cache/
+.DS_Store
+
+# Next.js / Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env.local
+
+# data lokal aplikasi web (indeks dari PDF, state tugas agent)
+data/indeks/*.json
+data/tugas/

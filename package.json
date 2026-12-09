@@ -1,0 +1,29 @@
+{
+  "name": "asisten-datasheet-iot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "uji": "for t in test test-tools test-tolak test-rag test-ai test-agent; do echo \"== $t\"; tsx lib/$t.ts || exit 1; done",
+    "indeks": "tsx scripts/bangun-indeks.ts",
+    "uji-rag": "tsx scripts/uji-rag.ts"
+  },
+  "dependencies": {
+    "next": "16.4.3",
+    "pdf-parse": "^2.4.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.3",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
