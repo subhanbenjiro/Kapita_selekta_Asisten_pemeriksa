@@ -1,6 +1,6 @@
 # Asisten Pemeriksa Spesifikasi dan Kompatibilitas Komponen dari Datasheet untuk Perancangan Sistem IoT
 
-[![Uji otomatis](https://github.com/USERNAME/kapita-selekta-asisten-datasheet-iot/actions/workflows/test.yml/badge.svg)](https://github.com/USERNAME/kapita-selekta-asisten-datasheet-iot/actions/workflows/test.yml)
+[![Uji otomatis](https://github.com/subhanbenjiro/Kapita_selekta_Asisten_pemeriksa/actions/workflows/test.yml/badge.svg)](https://github.com/subhanbenjiro/Kapita_selekta_Asisten_pemeriksa/actions/workflows/test.yml)
 
 Aplikasi untuk membantu mahasiswa Teknik Elektro dan teknisi pemula membaca datasheet saat merancang node sensor IoT. Pengguna mengajukan pertanyaan spesifikasi atau kompatibilitas, sistem mengambil potongan dokumen yang relevan, model menyusun jawaban JSON terstruktur, lalu **kode** memeriksa bahwa setiap nilai punya kutipan bukti harfiah dari dokumen. Tanpa dasar di dokumen, sistem menolak menjawab.
 
