@@ -1,8 +1,8 @@
 # CATATAN PROSES — MINGGU 15 (maks 2 halaman)
-Nama / NIM / K : Silluet Subhan Benjiro / [ISI NIM] / 81     Tanggal: [ISI]     Jam kerja minggu ini: [ISI jam sebenarnya]
+Nama / NIM / K : Silluet Subhan Benjiro /81     Tanggal: 1/12/2026     
 
 ## 1. Yang saya kerjakan
-[ISI]
+
 
 ## 2. READ — yang saya amati / yang mengejutkan
 [ISI dari pengamatan nyata]
