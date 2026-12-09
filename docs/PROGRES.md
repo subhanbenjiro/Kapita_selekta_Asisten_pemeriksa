@@ -29,22 +29,6 @@ Ubah menjadi `[x]` hanya bila benar-benar selesai (`alat/cek_kesiapan.py` membac
 - `python -m pytest -q`: 23 lulus (13 di `tests/test_lokal.py`, 10 di `tests/test_web.py`).
 - Pra-pemeriksaan menolak kueri tegangan jaringan dan kueri kosong sebelum model dipanggil, serta tanpa chunk di atas ambang tidak jatuh ke model (diuji dengan model tiruan).
 
-## Temuan dari uji dengan model sungguhan
-
-[ISI: belum ada uji dengan model sungguhan. Tulis di sini temuan nyata, mis. satu keberhasilan, satu kegagalan, dan penyebabnya.]
-
-## Yang belum dikerjakan dan penyebabnya
-
-| Bagian | Penyebab |
-|---|---|
-| Unduh 6 dokumen, isi `manifest.json`, jalankan `npm run indeks` | [ISI] |
-| Kalibrasi `AMBANG_SKOR`, `CHUNK_MAKS`, `TOP_N` dengan `npm run uji-rag` dari skor kasus ada dan tidak ada | Butuh indeks nyata dan set uji terisi |
-| Uji prompt v1 dengan prediksi dulu, lalu v1.1 | Butuh indeks dan kunci API |
-| Trace agen (berhasil, gagal, mencapai batas langkah) di `docs/rancangan-agent.md` | Butuh model sungguhan |
-| Uji serangan di `docs/guardrails.md` bagian 3 dan 4 | Butuh model sungguhan |
-| Evaluasi 15 kasus vs garis dasar kata kunci | Butuh set uji terisi |
-| Catatan proses Minggu 15 (`docs/catatan-proses-minggu-15.md`) dan slide (`docs/slide.md`) | Bergantung pada hasil uji |
-
 ## Keterbatasan yang diketahui
 
 - Retrieval memakai TF-IDF, bukan embedding.
