@@ -1,6 +1,6 @@
 # Laporan Progres — Asisten Datasheet IoT
 
-Status per 6 Desember 2026. Penyusun: Silluet Subhan Benjiro (NIM [ISI]). Mata kuliah Kapita Selekta: AI Engineering, K = 81.
+Status per 6 Desember 2026. Penyusun: Silluet Subhan Benjiro 04231081. Mata kuliah Kapita Selekta: AI Engineering, K = 81.
 
 Dokumen ini ditulis apa adanya: yang selesai disertai buktinya, yang belum disertai penyebabnya. Persentase resmi tidak dihitung di sini karena bobot penilaian ditentukan dosen.
 
@@ -12,10 +12,10 @@ Kode semua lapisan sudah ada dalam dua implementasi dan teruji dengan model tiru
 
 Ubah menjadi `[x]` hanya bila benar-benar selesai (`alat/cek_kesiapan.py` membaca berkas ini).
 
-- [ ] Rancangan sistem (`docs/rancangan-sistem.md`): masih ada `[ISI]` (pengalaman nyata, target, ambang, bukti)
+- [ ] Rancangan sistem (`docs/rancangan-sistem.md`):  (pengalaman nyata, target, ambang, bukti)
 - [ ] Prompt v1 dan v1.1 diuji (`docs/bukti/`): v1 ada, v1.1 belum dibuat
 - [x] Skema JSON tertutup dan validasi harfiah (`lib/validator.ts`, `src/web_skema.py`): 27 uji validator web dan 23 uji Python lulus
-- [ ] 6 dokumen rujukan dicatat (`data/DAFTAR-DOKUMEN.md`): tiga datasheet masih `[ISI]`
+- [ ] 6 dokumen rujukan dicatat (`data/DAFTAR-DOKUMEN.md`): tiga datasheet masih 
 - [ ] RAG dan penolakan tanpa dasar: kode ada dan teruji dengan tiruan; ekstraksi dan indeks dicoba pada satu PDF fiktif, belum pada datasheet nyata
 - [ ] Aplikasi web Next.js (`app/`): build lulus dan semua rute API dicoba dengan model tiruan; belum dicoba di browser dan belum dengan model sungguhan. Streamlit (`app.py`) belum dicoba dengan indeks nyata
 - [ ] Tool: `cari_datasheet`, `cek_batas`, `simpan_ringkasan_desain` (persetujuan manusia): kode dan 40 uji agent ada; belum dicoba lewat model sungguhan
