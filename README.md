@@ -12,7 +12,7 @@ Aplikasi untuk membantu mahasiswa Teknik Elektro dan teknisi pemula membaca data
 |---|---|
 | Mata kuliah | Kapita Selekta: AI Engineering (2 SKS), Ganjil 2026/2027 |
 | Institusi | Institut Teknologi Kalimantan (ITK), Teknik Elektro |
-| Penyusun | Silluet Subhan Benjiro (NIM [ISI]) |
+| Penyusun | Silluet Subhan Benjiro (04231081) |
 | Kode peserta | K = 81 (min. 6 dokumen rujukan, min. 15 kasus uji, min. 3 tool, mode output ringkas tidak wajib) |
 
 ## Isi sistem
