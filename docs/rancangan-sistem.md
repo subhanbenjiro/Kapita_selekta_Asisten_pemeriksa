@@ -1,7 +1,7 @@
 # Rancangan Sistem — Asisten Pemeriksa Spesifikasi dan Kompatibilitas Komponen dari Datasheet untuk Perancangan Sistem IoT
 
 Kapita Selekta: AI Engineering · Ganjil 2026/2027
-Nama: Silluet Subhan Benjiro | NIM: [ISI — NIM sebenarnya, bukan K] | Prodi: Teknik Elektro | K = 81
+Nama: Silluet Subhan Benjiro | NIM: 04231081 | Prodi: Teknik Elektro | K = 81
 
 > Revisi: menyamakan seluruh dokumen dengan desain terbaru (3 datasheet + 3 jurnal) dan mengosongkan bagian bukti sampai uji nyata dijalankan.
 
